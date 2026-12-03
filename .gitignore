@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.pytest_cache/
+data/output/
+data/rejected/
+*.ipynb
+warehouse.duckdb
+warehouse.duckdb.wal
+warehouse.duckdb*
+target/
+logs/
+.user.yml
